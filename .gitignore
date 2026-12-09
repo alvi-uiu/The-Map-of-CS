@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+tools/atlas/preview.html
+tools/atlas/report.txt
+tools/atlas/preview.png
+tools/atlas/__pycache__/
