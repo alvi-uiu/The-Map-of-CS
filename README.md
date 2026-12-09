@@ -1,7 +1,6 @@
 # The Map of CS
 
 An interactive, three-level map of computer science: **12 fields, 67 subfields, 263 specialisms**.
-No papers, authors, venues, or rankings — just the territory.
 
 **Live:** https://alvi-uiu.github.io/The-Map-of-CS/
 
